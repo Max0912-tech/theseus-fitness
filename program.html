@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Program | THESEUS Fitness</title>
+</head>
+<body>
+    <nav>
+        <div class="nav__logo">
+            <a href="home.html"><img src="theseus/logo.png" alt="logo"></a>
+        </div>
+        <ul class="nav__links">
+            <li class="link"><a href="home.html">Home</a></li>
+            <li class="link active"><a href="store.html">Store</a></li> 
+            <li class="link"><a href="program.html">Program</a></li>
+            <li class="link"><a href="service.html">Services</a></li>
+            <li class="link"><a href="about.html">About</a></li>
+            <li class="link"><a href="community.html">Community</a></li>
+            <li class="link active"><a href="lore.html">Lore</a></li>
+        </ul>
+        <button class="btn">Join the Crew</button>
+    </nav>
+
+    <!-- SECTION 1: HEADER -->
+    <header class="section__container header__container">
+        <div class="header__content">
+            <span class="bg__blur"></span>
+            <span class="bg__blur header__blur"></span>
+            <h4>TRAINING & CHALLENGES</h4>
+            <h1>FORGE YOUR <span>LEGEND</span></h1>
+            <p>
+                Whether you are a beginner learning your first pull-up or an elite 
+                athlete testing your limits, our programs are designed to break you 
+                down and build you back stronger. We offer systematic tutoring for 
+                growth and mythological challenges for glory.
+            </p>
+        </div>
+        <div class="header__image">
+            <img src="theseus/theseusfightingminatour.png" alt="program-header"/>
+        </div>
+    </header>
+
+    <!-- SECTION 2: THE ACADEMY (Requirement: At least 5 Services) -->
+    <section class="section__container explore__container">
+        <div class="explore__header">
+            <h2 class="section__header">THE ACADEMY CURRICULUM</h2>
+            <div class="explore__nav">
+                <span><i class="ri-book-open-line"></i></span>
+            </div>
+        </div>
+        <!-- I expanded this grid to hold 5 items by tweaking CSS inlines or just letting it wrap -->
+        <div class="explore__grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            
+            <!-- Service 1 -->
+            <div class="explore__card">
+                <span><i class="ri-graduation-cap-fill"></i></span>
+                <h4>1. Calisthenics 101</h4>
+                <p>
+                    <strong>Level: Beginner.</strong> 
+                    Master the fundamentals. Learn body control, proper form for pushups 
+                    and dips, and how to utilize the welded wall-bars safely.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--secondary-color); margin-top: 10px;">Location: Main Hall, Zone A</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="explore__card">
+                <span><i class="ri-fire-fill"></i></span>
+                <h4>2. Advanced Dynamics</h4>
+                <p>
+                    <strong>Level: Advanced.</strong> 
+                    Unlock the "impossible." Focused tutoring on muscle-ups, front levers, 
+                    and freestyle movements using our ceiling ropes.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--secondary-color); margin-top: 10px;">Location: The Ropes, Zone B</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="explore__card" style="border: 1px solid var(--secondary-color);">
+                <span><i class="ri-brain-line"></i></span>
+                <h4>3. The Labyrinth Protocol</h4>
+                <p>
+                    <strong>Dual-Task Training.</strong> 
+                    Our signature method. You don't just hold a plank; you solve logic puzzles 
+                    projected on the floor while holding it. Trains neuroplasticity under physical stress.
+                </p>
+                <a href="#">View Demo <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="explore__card">
+                <span><i class="ri-user-voice-fill"></i></span>
+                <h4>4. 1-on-1 Tutoring</h4>
+                <p>
+                    <strong>Personalized.</strong> 
+                    Get a dedicated mentor. We analyze your bio-mechanics and build 
+                    a routine specifically for your anatomy and goals.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--secondary-color); margin-top: 10px;">Location: Full Gym Access</p>
+            </div>
+
+            <!-- Service 5 (ADDED TO MEET REQUIREMENT) -->
+            <div class="explore__card">
+                <span><i class="ri-heart-pulse-fill"></i></span>
+                <h4>5. Mobility & Recovery</h4>
+                <p>
+                    <strong>Level: All.</strong> 
+                    Injury prevention is key. Learn active release techniques, yoga-fusion 
+                    stretches, and joint pre-hab to keep your body serving your mind.
+                </p>
+                <p style="font-size: 0.8rem; color: var(--secondary-color); margin-top: 10px;">Location: Mat Area</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NEW SECTION: BOOKING FORM (Requirement: Appointment/Booking system) -->
+    <section class="section__container join__container" id="booking">
+        <h2 class="section__header">BOOK YOUR SLOT</h2>
+        <p class="section__subheader">Reserve your spot in class or book a tutor.</p>
+        
+        <div style="background-color: var(--primary-color-light); padding: 2rem; border-radius: 10px; max-width: 600px; margin: 2rem auto;">
+            <form style="display: flex; flex-direction: column; gap: 1rem;">
+                <input type="text" placeholder="Full Name" style="padding: 1rem; border-radius: 5px; border: none;" required>
+                <input type="email" placeholder="Email Address" style="padding: 1rem; border-radius: 5px; border: none;" required>
+                
+                <select style="padding: 1rem; border-radius: 5px; border: none; color: #555;">
+                    <option value="" disabled selected>Select Service</option>
+                    <option value="1">Calisthenics 101</option>
+                    <option value="2">Advanced Dynamics</option>
+                    <option value="3">Stoic Mind Seminar</option>
+                    <option value="4">1-on-1 Tutoring</option>
+                    <option value="5">Mobility & Recovery</option>
+                </select>
+
+                <input type="date" style="padding: 1rem; border-radius: 5px; border: none; color: #555;">
+                
+                <button class="btn" type="submit" style="width: 100%;">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: SERVICE POLICY (Requirement: Write your own service policy) -->
+    <section class="section__container" style="text-align: center;">
+        <h2 class="section__header" style="font-size: 1.5rem;">SERVICE POLICIES</h2>
+        <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+            <div style="max-width: 300px; text-align: left;">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem;"><i class="ri-alert-line" style="color: var(--secondary-color);"></i> Cancellation</h4>
+                <p style="color: var(--text-light); font-size: 0.9rem;">
+                    Class bookings must be cancelled at least 24 hours in advance. Late cancellations will result in a deduction of one credit or a RM10 fee for subscribers.
+                </p>
+            </div>
+            <div style="max-width: 300px; text-align: left;">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem;"><i class="ri-time-line" style="color: var(--secondary-color);"></i> Punctuality</h4>
+                <p style="color: var(--text-light); font-size: 0.9rem;">
+                    To prevent injury, warm-ups are mandatory. Members arriving more than 15 minutes late will not be permitted to join the active session.
+                </p>
+            </div>
+            <div style="max-width: 300px; text-align: left;">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem;"><i class="ri-t-shirt-line" style="color: var(--secondary-color);"></i> Attire</h4>
+                <p style="color: var(--text-light); font-size: 0.9rem;">
+                    Appropriate athletic wear is required. No jeans or open-toed shoes allowed on the warehouse floor or inside the boxing ring.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: PRICING (Updated to match Proposal: RM129) -->
+    <section class="section__container price__container">
+        <h2 class="section__header">JOIN THE PROGRAM</h2>
+        <div class="price__grid">
+            <div class="price__card">
+                <div class="price__card__content">
+                    <h4>Drop-In Class</h4>
+                    <h3>RM 35</h3>
+                    <p><i class="ri-checkbox-circle-line"></i> Single Class Access</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Use of Equipment</p>
+                </div>
+                <button class="btn price__btn">Book Now</button>
+            </div>
+            <div class="price__card">
+                <div class="price__card__content">
+                    <h4>The Reconstruction</h4>
+                    <!-- FIXED: Matches Home/Proposal -->
+                    <h3>RM 129</h3>
+                    <p style="font-size: 0.8rem; color: var(--secondary-color);">/ Month</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Unlimited Classes</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Daily Tutoring</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Nutrition Plan</p>
+                </div>
+                <button class="btn price__btn" style="background-color: var(--secondary-color); color: var(--primary-color);">Join Now</button>
+            </div>
+            <div class="price__card">
+                <div class="price__card__content">
+                    <h4>Demigod Tier</h4>
+                    <h3>RM 350</h3>
+                    <p style="font-size: 0.8rem; color: var(--secondary-color);">/ Quarter</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Unlimited Everything</p>
+                    <p><i class="ri-checkbox-circle-line"></i> 1 Free PT Session</p>
+                    <p><i class="ri-checkbox-circle-line"></i> Free T-Shirt</p>
+                </div>
+                <button class="btn price__btn">Join Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (Updated to be consistent) -->
+    <footer class="section__container footer__container">
+        <span class="bg__blur"></span>
+        <span class="bg__blur footer__blur"></span>
+        <div class="footer__col">
+            <div class="footer__logo"><img src="theseus/logo.png" alt="logo"></div>
+            <p>
+                "The Ship of Theseus": If you replace every part of yourself, are you the same person? No. You are better.
+            </p>
+            <div class="footer__socials">
+                <a href="#"><i class="ri-facebook-box-line"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Quick Links</h4>
+            <a href="#">About THESEUS</a>
+            <a href="#">The Team</a>
+            <a href="#">Partners</a>
+            <a href="#">Careers</a>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Support</h4>
+            <a href="#">FAQ</a>
+            <a href="#">Safety Policy</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Live Chat</a>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Contact Us</h4>
+            <!-- UPDATED ADDRESS TO MATCH REPORT -->
+            <a href="#" class="contact__link"><i class="ri-map-pin-line"></i> Lot 88, Hicom-Glenmarie Industrial Park</a>
+            <a href="#" class="contact__link"><i class="ri-phone-line"></i> +603-5555-0199</a>
+            <a href="#" class="contact__link"><i class="ri-mail-line"></i> contact@theseus.my</a>
+            <a href="#" class="contact__link"><i class="ri-time-line"></i> Mon-Sun: 7am - 11pm</a>
+        </div>
+    </footer>
+    <div class="footer__bar">
+        Copyright © 2025 THESEUS Fitness Sdn Bhd. All rights reserved.
+    </div>
+</body>
+</html>

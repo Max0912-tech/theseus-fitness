@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css" />
+    <title>The Armoury | THESEUS</title>
+    
+    <style>
+        /* --- STORE GRID SYSTEM --- */
+        .explore__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            align-items: stretch; 
+        }
+
+        /* --- CARD ARCHITECTURE --- */
+        .explore__card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            border: 1px solid #333;
+            transition: transform 0.3s ease;
+        }
+        
+        .explore__card:hover {
+            border-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        /* Push button to bottom */
+        .explore__card .price__btn {
+            margin-top: auto; 
+            width: 100%;
+        }
+
+        /* --- FORM ELEMENTS (Dark Theme) --- */
+        .explore__card select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #111317;
+            color: #d1d5db;
+            border: 1px solid #35373b;
+            border-radius: 5px;
+            outline: none;
+            cursor: pointer;
+        }
+        .explore__card select:focus {
+            border-color: #FFD700;
+        }
+
+        /* --- STATUS LABELS --- */
+        .status-badge {
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        .status-drop { color: #FFD700; } /* Gold for Pre-Order */
+        .status-stock { color: #00cc66; } /* Green for In Stock */
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav__logo">
+            <a href="home.html"><img src="theseus/logo.png" alt="logo"></a>
+        </div>
+        <ul class="nav__links">
+            <li class="link"><a href="home.html">Home</a></li>
+            <li class="link active"><a href="store.html">Store</a></li> 
+            <li class="link"><a href="program.html">Program</a></li>
+            <li class="link"><a href="service.html">Services</a></li>
+            <li class="link"><a href="about.html">About</a></li>
+            <li class="link"><a href="community.html">Community</a></li>
+        </ul>
+        <button class="btn"><i class="ri-shopping-cart-2-fill"></i> Cart (0)</button>
+    </nav>
+
+    <header class="section__container header__container">
+        <div class="header__content">
+            <span class="bg__blur"></span>
+            <h4>ESSENTIALS ONLY</h4>
+            <h1>THE <span>ARMOURY</span></h1>
+            <p>
+                We don't sell vanity. We sell tools. 
+                Our inventory is strictly curated for performance. 
+                Apparel is released in limited "Drops" to minimize waste.
+            </p>
+        </div>
+        <div class="header__image">
+            <img src="theseus/store.jpg" alt="store-header"/>
+        </div>
+    </header>
+
+    <!-- STORE CONTAINER -->
+    <section class="section__container explore__container">
+        <div class="explore__header">
+            <h2 class="section__header">COMBAT GEAR</h2>
+            <div class="explore__nav">
+                <span><i class="ri-filter-3-line"></i> Essentials</span>
+            </div>
+        </div>
+        
+        <!-- GRID START -->
+        <div class="explore__grid">
+
+            <!-- === CATEGORY 1: TOOLS (High Margin / Low Maintenance) === -->
+            <div class="explore__card">
+                <span><i class="ri-hammer-fill"></i></span>
+                <h4>Wooden Rings</h4>
+                <span class="status-badge status-stock">● In Stock (KL)</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Birch wood. Numbered straps. The ultimate tool for upper body stability.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 120.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-hammer-fill"></i></span>
+                <h4>Parallettes (Steel)</h4>
+                <span class="status-badge status-stock">● In Stock (KL)</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Low profile. Essential for teaching handstands and planches safely.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 85.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-speed-mini-fill"></i></span>
+                <h4>Speed Rope</h4>
+                <span class="status-badge status-stock">● In Stock (KL)</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Ball-bearing rotation. For conditioning and footwork drills.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 45.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-contract-left-right-line"></i></span>
+                <h4>Mobility Bands</h4>
+                <span class="status-badge status-stock">● In Stock (KL)</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Set of 3 (Light/Med/Heavy). For warmups and assisted pull-ups.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 60.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <!-- === CATEGORY 2: THE "DROP" (Apparel - Pre-Order Only) === -->
+            <div class="explore__card" style="border-color: var(--secondary-color);">
+                <span><i class="ri-t-shirt-fill"></i></span>
+                <h4>"Hero" Oversized Tee</h4>
+                <span class="status-badge status-drop">⚠ Pre-Order Drop</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Heavy cotton. 'Built Not Bought' print.</p>
+                <select>
+                    <option>Size: S</option>
+                    <option>Size: M</option>
+                    <option>Size: L</option>
+                </select>
+                <h4 style="color: var(--secondary-color);">RM 59.00</h4>
+                <button class="btn price__btn" style="background-color: var(--secondary-color); color: var(--primary-color);">Join The Drop</button>
+            </div>
+
+            <div class="explore__card" style="border-color: var(--secondary-color);">
+                <span><i class="ri-t-shirt-fill"></i></span>
+                <h4>"Argonaut" Hoodie</h4>
+                <span class="status-badge status-drop">⚠ Pre-Order Drop</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Limited Edition Black/Gold. Ships in 14 days.</p>
+                <select>
+                    <option>Color: Void Black</option>
+                    <option>Color: Ash Grey</option>
+                </select>
+                <h4 style="color: var(--secondary-color);">RM 110.00</h4>
+                <button class="btn price__btn" style="background-color: var(--secondary-color); color: var(--primary-color);">Join The Drop</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-t-shirt-fill"></i></span>
+                <h4>Training Cap</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Snapback. Embroidered Logo. Bad hair day essential.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 35.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <!-- === CATEGORY 3: CONSUMABLES (High Turnover / Daily Sales) === -->
+            <div class="explore__card">
+                <span><i class="ri-drop-fill"></i></span>
+                <h4>Liquid Chalk</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">250ml. Mess-free. Essential for grip safety.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 25.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-tape-line"></i></span>
+                <h4>Gymnastic Tape</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Cotton tape for wrist support and bar friction.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 15.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-flask-fill"></i></span>
+                <h4>Whey Isolate</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Pure protein. No fillers. Chocolate or Vanilla.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 180.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-flashlight-fill"></i></span>
+                <h4>Creatine Monohydrate</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">500g. The only supplement proven to work.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 50.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-hand-coin-line"></i></span>
+                <h4>Grip Trainer Ring</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Silicone ring (60lb resistance) for forearm strength.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 15.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <!-- === CATEGORY 4: GAMIFICATION ITEMS (The "Argonaut" Special) === -->
+            <div class="explore__card">
+                <span><i class="ri-shield-star-fill"></i></span>
+                <h4>The Codex (Logbook)</h4>
+                <span class="status-badge status-stock">● In Stock</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Physical training log. Used to track Quests & Ranks.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 20.00</h4>
+                <button class="btn price__btn">Add to Cart</button>
+            </div>
+
+            <div class="explore__card">
+                <span><i class="ri-vip-crown-2-fill"></i></span>
+                <h4>Argonaut Patch (Rank 1)</h4>
+                <span class="status-badge status-drop">⚠ Restricted</span>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Velcro patch. Only purchasable after completing 'Quest of Body'.</p>
+                <h4 style="color: var(--secondary-color); margin-top: 10px;">RM 25.00</h4>
+                <button class="btn price__btn" disabled style="border-color: #555; color: #555;">Locked</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LEAN POLICY SECTION -->
+    <section class="section__container" style="background-color: var(--primary-color-light); border-radius: 10px; margin-bottom: 2rem;">
+        <h2 class="section__header" style="font-size: 1.5rem;">LEAN RETAIL POLICY</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; text-align: left;">
+            <div>
+                <h4 style="color: var(--white); margin-bottom: 1rem;"><i class="ri-time-line" style="color: var(--secondary-color);"></i> The Drop Model</h4>
+                <p style="color: var(--text-light);">
+                    To minimize waste and ensure quality, all apparel is sold via **Pre-Order Drops**. 
+                    Drops open on the 1st of every month and ship on the 15th. 
+                    We do not hold excess inventory.
+                </p>
+            </div>
+            <div>
+                <h4 style="color: var(--white); margin-bottom: 1rem;"><i class="ri-refund-2-line" style="color: var(--secondary-color);"></i> Returns</h4>
+                <p style="color: var(--text-light);">
+                    Consumables (Chalk, Supplements) are non-refundable once opened. 
+                    Equipment comes with a 6-month structural warranty.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="section__container footer__container">
+        <span class="bg__blur"></span>
+        <span class="bg__blur footer__blur"></span>
+        <div class="footer__col">
+            <div class="footer__logo"><img src="theseus/logo.png" alt="logo"></div>
+            <p>"The Ship of Theseus": If you replace every part of yourself, are you the same person? No. You are better.</p>
+        </div>
+        <div class="footer__col">
+            <h4>Quick Links</h4>
+            <a href="store.html">Store</a>
+            <a href="program.html">Program</a>
+            <a href="community.html">Community</a>
+        </div>
+        <div class="footer__col">
+            <h4>Support</h4>
+            <a href="contact.html">FAQ</a>
+            <a href="#">Safety Policy</a>
+            <a href="#">Refund Policy</a>
+        </div>
+        <div class="footer__col">
+            <h4>Contact Us</h4>
+            <a href="#" class="contact__link"><i class="ri-map-pin-line"></i> Lot 88, Hicom-Glenmarie Industrial Park</a>
+            <a href="#" class="contact__link"><i class="ri-phone-line"></i> +603-5555-0199</a>
+            <a href="#" class="contact__link"><i class="ri-mail-line"></i> contact@theseus.my</a>
+        </div>
+    </footer>
+</body>
+</html>

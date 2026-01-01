@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Services | THESEUS Fitness</title>
+</head>
+<body>
+    <nav>
+        <div class="nav__logo">
+            <a href="home.html"><img src="theseus/logo.png" alt="logo"></a>
+        </div>
+        <ul class="nav__links">
+            <li class="link"><a href="home.html">Home</a></li>
+            <li class="link active"><a href="store.html">Store</a></li> 
+            <li class="link"><a href="program.html">Program</a></li>
+            <li class="link"><a href="service.html">Services</a></li>
+            <li class="link"><a href="about.html">About</a></li>
+            <li class="link"><a href="community.html">Community</a></li>
+            <li class="link active"><a href="lore.html">Lore</a></li>
+        </ul>
+        <button class="btn">Join the Crew</button>
+    </nav>
+
+    <!-- SECTION 1: HEADER -->
+    <header class="section__container header__container">
+        <div class="header__content">
+            <span class="bg__blur"></span>
+            <span class="bg__blur header__blur"></span>
+            <h4>EXPERTISE & GUIDANCE</h4>
+            <h1>THE <span>COUNCIL</span></h1>
+            <p>
+                A ship is only as good as its crew. At THESEUS, we provide the pinnacle 
+                of sports science, nutritional alchemy, and veteran mentorship. 
+                Below are our 5 core professional services designed to engineer your transformation.
+            </p>
+        </div>
+        <div class="header__image">
+            <img src="theseus/ringpullup.jpg" alt="service-header"/>
+        </div>
+    </header>
+
+    <!-- SECTION 2: 5 SERVICES -->
+    <section class="section__container explore__container">
+        <div class="explore__header">
+            <h2 class="section__header">PROFESSIONAL SERVICES</h2>
+            <div class="explore__nav">
+                <span><i class="ri-tools-line"></i></span>
+            </div>
+        </div>
+        
+        <div class="explore__grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+            
+            <!-- Service 1 -->
+            <div class="explore__card">
+                <span><i class="ri-microscope-line"></i></span>
+                <h4>1. Bio-Mechanic Screening</h4>
+                <p>
+                    A full body kinetic chain analysis by Dr. Aris. We identify weak links 
+                    and mobility restrictions before you start lifting to prevent injury.
+                </p>
+                <p style="color: var(--secondary-color); font-size: 0.9rem; margin-top: 10px;">
+                    <i class="ri-map-pin-line"></i> Location: Lab Room B
+                </p>
+                <a href="#booking">Book Now <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="explore__card">
+                <span><i class="ri-blaze-fill"></i></span>
+                <h4>2. Calisthenics Personal Training</h4>
+                <p>
+                    1-on-1 coaching with Elena Vane. Master the Planche, Front Lever, 
+                    and Muscle-Up with hands-on spotting and technique correction.
+                </p>
+                <p style="color: var(--secondary-color); font-size: 0.9rem; margin-top: 10px;">
+                    <i class="ri-map-pin-line"></i> Location: Main Gym Floor
+                </p>
+                <a href="#booking">Book Now <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="explore__card">
+                <span><i class="ri-flask-line"></i></span>
+                <h4>3. Clinical Nutrition Planning</h4>
+                <p>
+                    Marcus Cole builds a 12-week meal plan tailored to your metabolic rate. 
+                    Includes supplement recommendations from our partners.
+                </p>
+                <p style="color: var(--secondary-color); font-size: 0.9rem; margin-top: 10px;">
+                    <i class="ri-map-pin-line"></i> Location: Consultation Office
+                </p>
+                <a href="#booking">Book Now <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="explore__card">
+                <span><i class="ri-compass-3-fill"></i></span>
+                <h4>4. Competition Mentorship</h4>
+                <p>
+                    Psychological conditioning with Silas. Prepare your mind for the 
+                    stress of "The 12 Labours" or external tournaments.
+                </p>
+                <p style="color: var(--secondary-color); font-size: 0.9rem; margin-top: 10px;">
+                    <i class="ri-map-pin-line"></i> Location: Seminar Hall
+                </p>
+                <a href="#booking">Book Now <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="explore__card">
+                <span><i class="ri-shopping-cart-2-line"></i></span>
+                <h4>5. Equipment Maintenance</h4>
+                <p>
+                    Purchased a home rig? Our partners offer monthly safety checks 
+                    and bolt-tightening services for your personal gym setup.
+                </p>
+                <p style="color: var(--secondary-color); font-size: 0.9rem; margin-top: 10px;">
+                    <i class="ri-map-pin-line"></i> Location: Your Home / On-Site
+                </p>
+                <a href="#booking">Book Now <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 3: BOOKING FORM -->
+    <section class="section__container join__container" id="booking">
+        <h2 class="section__header">BOOK A CONSULTATION</h2>
+        <p class="section__subheader">Secure your slot with The Council.</p>
+        
+        <div style="background-color: var(--primary-color-light); padding: 2rem; border-radius: 10px; max-width: 600px; margin: 2rem auto;">
+            <form style="display: flex; flex-direction: column; gap: 1rem;">
+                <!-- Name -->
+                <input type="text" placeholder="Your Full Name" style="padding: 1rem; border-radius: 5px; border: none; outline: none;" required>
+                
+                <!-- Service Selection -->
+                <select style="padding: 1rem; border-radius: 5px; border: none; outline: none; color: #333;">
+                    <option value="" disabled selected>Select Service Required</option>
+                    <option value="1">Bio-Mechanic Screening</option>
+                    <option value="2">Calisthenics PT</option>
+                    <option value="3">Nutrition Planning</option>
+                    <option value="4">Competition Mentorship</option>
+                    <option value="5">Equipment Maintenance</option>
+                </select>
+
+                <!-- Date Selection -->
+                <input type="date" style="padding: 1rem; border-radius: 5px; border: none; outline: none; color: #333;">
+                
+                <!-- Submit -->
+                <button class="btn" type="submit" style="width: 100%; font-weight: bold;">Confirm Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECTION 4: SERVICE POLICY (CENTERED FIXED) -->
+    <!-- Removed 'class__container' class to fix the off-center issue -->
+    <section class="section__container" style="text-align: center;">
+        <h2 class="section__header">SERVICE POLICIES</h2>
+        
+        <!-- Added max-width and margin:auto to ensure it stays centered on large screens -->
+        <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; text-align: left; margin: 2rem auto; max-width: 1000px;">
+            
+            <div style="flex: 1; min-width: 280px; background: var(--primary-color-light); padding: 2rem; border-radius: 10px; border-top: 4px solid var(--secondary-color);">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem; font-size: 1.2rem;">
+                    <i class="ri-money-dollar-circle-line" style="color: var(--secondary-color); margin-right: 10px;"></i> 
+                    Payment & Refunds
+                </h4>
+                <p style="color: var(--text-light); font-size: 0.95rem;">
+                    All services must be paid 50% upfront. Refunds are only processed if cancellation occurs 48 hours before the appointment. Late cancellations incur a RM50 fee.
+                </p>
+            </div>
+
+            <div style="flex: 1; min-width: 280px; background: var(--primary-color-light); padding: 2rem; border-radius: 10px; border-top: 4px solid var(--secondary-color);">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem; font-size: 1.2rem;">
+                    <i class="ri-shield-check-line" style="color: var(--secondary-color); margin-right: 10px;"></i> 
+                    Liability
+                </h4>
+                <p style="color: var(--text-light); font-size: 0.95rem;">
+                    While our Sport Scientists ensure safety, all physical training carries risk. Members must sign a waiver before commencing 1-on-1 sessions.
+                </p>
+            </div>
+
+            <div style="flex: 1; min-width: 280px; background: var(--primary-color-light); padding: 2rem; border-radius: 10px; border-top: 4px solid var(--secondary-color);">
+                <h4 style="color: var(--white); margin-bottom: 0.5rem; font-size: 1.2rem;">
+                    <i class="ri-time-line" style="color: var(--secondary-color); margin-right: 10px;"></i> 
+                    Late Arrival
+                </h4>
+                <p style="color: var(--text-light); font-size: 0.95rem;">
+                    Sessions will end at the scheduled time regardless of arrival time. If you are more than 20 minutes late, the session is forfeited.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="section__container footer__container">
+        <span class="bg__blur"></span>
+        <span class="bg__blur footer__blur"></span>
+        <div class="footer__col">
+            <div class="footer__logo"><img src="theseus/logo.png" alt="logo"></div>
+            <p>
+                "The Ship of Theseus": If you replace every part of yourself, are you the same person? No. You are better.
+            </p>
+            <div class="footer__socials">
+                <a href="#"><i class="ri-facebook-box-line"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Quick Links</h4>
+            <a href="#">About THESEUS</a>
+            <a href="#">The Team</a>
+            <a href="#">Partners</a>
+            <a href="#">Careers</a>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Support</h4>
+            <a href="#">FAQ</a>
+            <a href="#">Safety Policy</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Live Chat</a>
+        </div>
+        
+        <div class="footer__col">
+            <h4>Contact Us</h4>
+            <!-- UPDATED ADDRESS TO MATCH REPORT -->
+            <a href="#" class="contact__link"><i class="ri-map-pin-line"></i> Lot 88, Hicom-Glenmarie Industrial Park</a>
+            <a href="#" class="contact__link"><i class="ri-phone-line"></i> +603-5555-0199</a>
+            <a href="#" class="contact__link"><i class="ri-mail-line"></i> contact@theseus.my</a>
+            <a href="#" class="contact__link"><i class="ri-time-line"></i> Mon-Sun: 7am - 11pm</a>
+        </div>
+    </footer>
+    <div class="footer__bar">
+        Copyright © 2025 THESEUS Fitness Sdn Bhd. All rights reserved.
+    </div>
+</body>
+</html>
